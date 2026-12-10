@@ -41,6 +41,7 @@ security update*), then use the matching release from [Releases](../../releases)
 
 | Release | Android | Build number | Security patch | Stock launcher SHA-256 |
 |---|---|---|---|---|
+| [`v3.2-CP4A.261205.008.B2`](../../releases/tag/v3.2-CP4A.261205.008.B2) | Android 17 | `CP4A.261205.008.B2` | December 2026 (`2026-12-05`) | `8410d410…` |
 | [`v3.2-CP4A.261105.040.A1`](../../releases/tag/v3.2-CP4A.261105.040.A1) | Android 17 | `CP4A.261105.040.A1` | November 2026 (`2026-11-05`) | `bb41ffda…` |
 | [`v3.2-CP3A.261005.005`](../../releases/tag/v3.2-CP3A.261005.005) | Android 17 | `CP3A.261005.005` | October 2026 (`2026-10-05`) | `9806f0ca…` |
 
